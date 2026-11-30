@@ -17,7 +17,7 @@ A **9-month practical placement starting May 2027** in the Hannover / Hildesheim
 ## 📫 Let's connect
 If you're a developer, want to exchange ideas, or know of an opening from May 2027, I'd be happy to hear from you!
 
-- LinkedIn: linkedin.com/in/artjom-hensel-889710259
+- LinkedIn: https://linkedin.com/in/artjom-hensel-889710259
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
