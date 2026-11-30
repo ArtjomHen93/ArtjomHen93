@@ -1,6 +1,6 @@
 # Hallo, ich bin Artjom 👋
 
-**Quereinsteiger: Vom 1st-Level-Support in die Softwareentwicklung** 💻
+**Vom 1st-Level-Support in die Softwareentwicklung** 💻
 
 Nach über vier Jahren im technischen Kundensupport habe ich mich für den nächsten Schritt entschieden: Im Februar 2026 habe ich meine Umschulung zum **Fachinformatiker für Anwendungsentwicklung** an der Bildungsakademie Hannover begonnen.
 
