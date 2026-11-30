@@ -1,23 +1,27 @@
-# Hi, I'm Artjom 👋
+# Hallo, ich bin Artjom 👋
 
-**Career changer: from 1st-level support to software development** 💻
+**Quereinsteiger: Vom 1st-Level-Support in die Softwareentwicklung** 💻
 
-After more than four years in technical customer support, I decided to take the next step: in February 2026 I started a retraining as an **IT Specialist for Application Development** (Fachinformatiker für Anwendungsentwicklung) at Bildungsakademie Hannover.
+Nach über vier Jahren im technischen Kundensupport habe ich mich für den nächsten Schritt entschieden: Im Februar 2026 habe ich meine Umschulung zum **Fachinformatiker für Anwendungsentwicklung** an der Bildungsakademie Hannover begonnen.
 
-I didn't want to start unprepared, so I taught myself Java fundamentals beforehand and earned my **Oracle Certified Associate (OCA, Java SE 8)** certification.
+Um nicht unvorbereitet zu starten, habe ich mir bereits im Vorfeld die Grundlagen in Java selbst beigebracht und die Zertifizierung **Oracle Certified Associate (OCA, Java SE 8)** abgeschlossen.
 
-## 🌱 Currently learning
+## 🌱 Aktuelle Schwerpunkte
+- Java, JDBC, MySQL & JUnit 5
 - Linux (LPI Linux Essentials)
 - Microsoft Azure (AZ-900)
-- Scrum
+- Scrum & Git
 
-## 🔎 Looking for
-A **9-month practical placement starting May 2027** in the Hannover / Hildesheim / Salzgitter area (remote or hybrid also works), where I can contribute to a development team, write clean code and keep learning.
+## 💻 Aktuelles Projekt
+- **[Arbeitszeit-Tracker (Java + MySQL)](https://github.com/ArtjomHen93/zeiterfassung-tracker):** Konsolenanwendung zur Erfassung und Auswertung von Arbeitszeiten mit JDBC, MySQL-Anbindung und JUnit-5-Tests.
 
-## 📫 Let's connect
-If you're a developer, want to exchange ideas, or know of an opening from May 2027, I'd be happy to hear from you!
+## 🔎 Auf der Suche nach
+Einem **9-monatigen Pflichtpraktikum ab Mai 2027** im Raum **Hannover / Hildesheim / Salzgitter** (gerne auch hybrid oder remote), in dem ich ein Entwicklerteam aktiv unterstützen, sauberen Code schreiben und in der Praxis weiter dazulerne.
 
-- LinkedIn: https://linkedin.com/in/artjom-hensel-889710259
+## 📫 Kontakt & Vernetzung
+Wenn du ebenfalls entwickelst, dich austauschen möchtest oder einen Praktikumsplatz ab Mai 2027 kennst, freue ich mich über eine Nachricht!
+
+- LinkedIn: [Artjom Hensel](https://linkedin.com/in/artjom-hensel-889710259)
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
