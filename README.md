@@ -12,9 +12,6 @@ Um nicht unvorbereitet zu starten, habe ich mir bereits im Vorfeld die Grundlage
 - Microsoft Azure (AZ-900)
 - Scrum & Git
 
-## 💻 Aktuelles Projekt
-- **[Arbeitszeit-Tracker (Java + MySQL)](https://github.com/ArtjomHen93/zeiterfassung-tracker):** Konsolenanwendung zur Erfassung und Auswertung von Arbeitszeiten mit JDBC, MySQL-Anbindung und JUnit-5-Tests.
-
 ## 🔎 Auf der Suche nach
 Einem **9-monatigen Pflichtpraktikum ab Mai 2027** im Raum **Hannover / Hildesheim / Salzgitter** (gerne auch hybrid oder remote), in dem ich ein Entwicklerteam aktiv unterstützen, sauberen Code schreiben und in der Praxis weiter dazulerne.
 
